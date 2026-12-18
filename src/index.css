@@ -1,1 +1,31 @@
 @import "tailwindcss";
+
+:root {
+  /* Primary Colors */
+  --primary: #102B20;
+  --primary-dark: #071B12;
+  --primary-light: #1B4030;
+
+  /* Accent Colors */
+  --accent: #D7F36A;
+  --accent-dark: #A5C64B;
+  --accent-light: #E5FF91;
+
+  /* Background Colors */
+  --background: #F4F5EC;
+  --background-dark: #102B20;
+  --surface: #FFFFFF;
+
+  /* Text Colors */
+  --text-primary: #102B20;
+  --text-secondary: #6B756D;
+  --text-light: #FFFFFF;
+
+  /* Border Colors */
+  --border: rgba(16, 43, 32, 0.12);
+  --border-light: rgba(255, 255, 255, 0.12);
+
+  /* Fonts */
+  --font-heading: "Bebas Neue", sans-serif;
+  --font-body: "Manrope", sans-serif;
+}

@@ -122,14 +122,14 @@ export default function PrizePool() {
     <section
       ref={sectionRef}
       id="prizes"
-      className="relative overflow-hidden bg-[#F4F5EC] py-24 text-[#102B20] sm:py-28 lg:py-20"
+      className="relative overflow-hidden bg-[var(--background)] py-24 text-[var(--text-primary)] sm:py-28 lg:py-20"
     >
       {/* SOFT GREEN RADIAL BACKGROUND */}
-      <div className="pointer-events-none absolute -left-40 top-10 h-[420px] w-[420px] rounded-full bg-[#D7F36A]/25 blur-[130px]" />
+      <div className="pointer-events-none absolute -left-40 top-10 h-[420px] w-[420px] rounded-full bg-[var(--accent)]/25 blur-[130px]" />
 
-      <div className="pointer-events-none absolute right-[-120px] top-[35%] h-[380px] w-[380px] rounded-full bg-[#A5C64B]/15 blur-[120px]" />
+      <div className="pointer-events-none absolute right-[-120px] top-[35%] h-[380px] w-[380px] rounded-full bg-[var(--accent-dark)]/15 blur-[120px]" />
 
-      <div className="pointer-events-none absolute bottom-[-100px] left-[35%] h-[300px] w-[300px] rounded-full bg-[#D7F36A]/15 blur-[110px]" />
+      <div className="pointer-events-none absolute bottom-[-100px] left-[35%] h-[300px] w-[300px] rounded-full bg-[var(--accent)]/15 blur-[110px]" />
 
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-16">
 
@@ -139,9 +139,9 @@ export default function PrizePool() {
           {/* LEFT HEADING */}
           <div>
             <div className="prize-label mb-6 flex items-center gap-3">
-              <span className="h-[2px] w-9 bg-[#8AAE35]" />
+              <span className="h-[2px] w-9 bg-[var(--accent-dark)]" />
 
-              <span className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#66852C]">
+              <span className="text-xs font-extrabold uppercase tracking-[0.25em] text-[var(--accent-dark)]">
                 The Reward Of Every Stride
               </span>
             </div>
@@ -153,7 +153,7 @@ export default function PrizePool() {
               <span
                 className="text-transparent"
                 style={{
-                  WebkitTextStroke: "1.5px #102B20",
+                  WebkitTextStroke: "1.5px var(--text-primary)",
                 }}
               >
                 GLORY.
@@ -165,30 +165,30 @@ export default function PrizePool() {
           <div className="prize-description max-w-md">
 
             <div className="mb-5 flex items-center gap-3">
-              <span className="h-[3px] w-10 rounded-full bg-[#A5C64B]" />
+              <span className="h-[3px] w-10 rounded-full bg-[var(--accent-dark)]" />
 
-              <span className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-[#789A32]">
+              <span className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-[var(--accent-dark)]">
                 Chase The Extraordinary
               </span>
             </div>
 
-            <p className="text-base font-medium leading-8 tracking-wide text-[#102B20]/70 sm:text-lg">
+            <p className="text-base font-medium leading-8 tracking-wide text-[var(--text-primary)]/70 sm:text-lg">
               Every finish line tells a{" "}
-              <span className="font-extrabold text-[#102B20]">
+              <span className="font-extrabold text-[var(--text-primary)]">
                 story.
               </span>{" "}
               Push your limits, chase your{" "}
-              <span className="font-extrabold text-[#789A32]">
+              <span className="font-extrabold text-[var(--accent-dark)]">
                 personal best
               </span>{" "}
               and earn a reward worth{" "}
-              <span className="font-extrabold text-[#102B20]">
+              <span className="font-extrabold text-[var(--text-primary)]">
                 running for.
               </span>
             </p>
 
-            <div className="mt-5 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#102B20]/40">
-              <Trophy size={15} className="text-[#789A32]" />
+            <div className="mt-5 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--text-primary)]/40">
+              <Trophy size={15} className="text-[var(--accent-dark)]" />
               Every stride brings you closer
             </div>
 
@@ -202,13 +202,13 @@ export default function PrizePool() {
               key={item.category}
               className={`prize-card group relative overflow-hidden rounded-3xl border p-6 transition-all duration-500 hover:-translate-y-2 sm:p-8 ${
                 item.featured
-                  ? "border-[#102B20] bg-[#102B20] text-white"
-                  : "border-[#102B20]/10 bg-white/70 text-[#102B20]"
+                  ? "border-[var(--primary)] bg-[var(--primary)] text-white"
+                  : "border-[var(--border)] bg-white/70 text-[var(--text-primary)]"
               }`}
             >
               {/* CARD DECORATION */}
               {item.featured && (
-                <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#D7F36A]/10 blur-3xl" />
+                <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[var(--accent)]/10 blur-3xl" />
               )}
 
               <div className="relative">
@@ -219,8 +219,8 @@ export default function PrizePool() {
                     <span
                       className={`mb-2 block text-xs font-extrabold tracking-[0.2em] ${
                         item.featured
-                          ? "text-[#D7F36A]"
-                          : "text-[#789A32]"
+                          ? "text-[var(--accent)]"
+                          : "text-[var(--accent-dark)]"
                       }`}
                     >
                       CATEGORY 0{index + 1}
@@ -234,7 +234,7 @@ export default function PrizePool() {
                       className={`mt-1 text-sm ${
                         item.featured
                           ? "text-white/50"
-                          : "text-[#102B20]/50"
+                          : "text-[var(--text-primary)]/50"
                       }`}
                     >
                       {item.subtitle}
@@ -244,8 +244,8 @@ export default function PrizePool() {
                   <div
                     className={`flex h-12 w-12 items-center justify-center rounded-full ${
                       item.featured
-                        ? "bg-[#D7F36A] text-[#102B20]"
-                        : "bg-[#D7F36A]/40 text-[#102B20]"
+                        ? "bg-[var(--accent)] text-[var(--primary)]"
+                        : "bg-[var(--accent)]/40 text-[var(--primary)]"
                     }`}
                   >
                     {index === 0 ? (
@@ -264,11 +264,11 @@ export default function PrizePool() {
                       className={`flex items-center justify-between gap-3 rounded-xl p-4 transition-colors duration-300 ${
                         prizeIndex === 0
                           ? item.featured
-                            ? "bg-[#D7F36A] text-[#102B20]"
-                            : "bg-[#D7F36A]/50 text-[#102B20]"
+                            ? "bg-[var(--accent)] text-[var(--primary)]"
+                            : "bg-[var(--accent)]/50 text-[var(--primary)]"
                           : item.featured
                             ? "bg-white/[0.07] text-white"
-                            : "bg-[#102B20]/[0.04] text-[#102B20]"
+                            : "bg-[var(--primary)]/[0.04] text-[var(--text-primary)]"
                       }`}
                     >
                       <div className="flex items-center gap-3">
@@ -301,14 +301,14 @@ export default function PrizePool() {
                   className={`mt-8 flex items-center justify-between border-t pt-5 ${
                     item.featured
                       ? "border-white/15"
-                      : "border-[#102B20]/10"
+                      : "border-[var(--border)]"
                   }`}
                 >
                   <span
                     className={`text-[10px] font-extrabold uppercase tracking-[0.18em] ${
                       item.featured
                         ? "text-white/45"
-                        : "text-[#102B20]/40"
+                        : "text-[var(--text-primary)]/40"
                     }`}
                   >
                     Earn Your Place
@@ -318,8 +318,8 @@ export default function PrizePool() {
                     size={18}
                     className={
                       item.featured
-                        ? "text-[#D7F36A]"
-                        : "text-[#8AAE35]"
+                        ? "text-[var(--accent)]"
+                        : "text-[var(--accent-dark)]"
                     }
                   />
                 </div>
@@ -330,14 +330,14 @@ export default function PrizePool() {
         </div>
 
         {/* PRIZE NOTE */}
-        <div className="prize-note mt-8 rounded-2xl border border-[#102B20]/10 bg-white/50 p-5 sm:p-6">
+        <div className="prize-note mt-8 rounded-2xl border border-[var(--border)] bg-white/50 p-5 sm:p-6">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-start">
             <Trophy
               size={20}
-              className="shrink-0 text-[#789A32]"
+              className="shrink-0 text-[var(--accent-dark)]"
             />
 
-            <p className="text-sm leading-7 text-[#102B20]/65">
+            <p className="text-sm leading-7 text-[var(--text-primary)]/65">
               Prize categories are subject to a minimum of 15 participants
               in each category. Age-group eligibility and other prize
               conditions apply as specified by the event organisers.
@@ -346,14 +346,14 @@ export default function PrizePool() {
         </div>
 
         {/* BOTTOM CTA */}
-        <div className="mt-14 flex flex-col items-start justify-between gap-6 border-t border-[#102B20]/15 pt-8 sm:flex-row sm:items-center">
+        <div className="mt-14 flex flex-col items-start justify-between gap-6 border-t border-[var(--border)] pt-8 sm:flex-row sm:items-center">
 
           <div>
             <p className="text-2xl font-black uppercase tracking-tight sm:text-3xl">
               YOUR MOMENT. YOUR VICTORY.
             </p>
 
-            <p className="mt-2 text-sm text-[#102B20]/55">
+            <p className="mt-2 text-sm text-[var(--text-primary)]/55">
               The finish line is waiting. Are you ready?
             </p>
           </div>
@@ -362,7 +362,7 @@ export default function PrizePool() {
             href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-4 rounded-full bg-[#102B20] px-7 py-4 text-xs font-extrabold uppercase tracking-wider text-white transition-all duration-300 hover:bg-[#789A32]"
+            className="group inline-flex items-center gap-4 rounded-full bg-[var(--primary)] px-7 py-4 text-xs font-extrabold uppercase tracking-wider text-white transition-all duration-300 hover:bg-[var(--accent-dark)]"
           >
             Register Now
 

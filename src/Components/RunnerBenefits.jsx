@@ -140,12 +140,12 @@ export default function RunnerBenefits() {
     <section
       ref={sectionRef}
       id="benefits"
-      className="relative overflow-hidden bg-[#102B20] py-24 text-[#F4F5EC] sm:py-28 lg:py-20"
+      className="relative overflow-hidden bg-[var(--primary)] py-24 text-[var(--background)] sm:py-28 lg:py-20"
     >
       {/* BACKGROUND GLOW */}
-      <div className="pointer-events-none absolute -left-40 top-10 h-[420px] w-[420px] rounded-full bg-[#D7F36A]/10 blur-[130px]" />
+      <div className="pointer-events-none absolute -left-40 top-10 h-[420px] w-[420px] rounded-full bg-[var(--accent)]/10 blur-[130px]" />
 
-      <div className="pointer-events-none absolute -right-40 bottom-0 h-[420px] w-[420px] rounded-full bg-[#A5C64B]/10 blur-[130px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-[420px] w-[420px] rounded-full bg-[var(--accent-dark)]/10 blur-[130px]" />
 
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-16">
 
@@ -154,9 +154,9 @@ export default function RunnerBenefits() {
 
           <div className="max-w-3xl">
             <div className="benefits-heading-item mb-6 flex items-center gap-3">
-              <span className="h-[2px] w-9 bg-[#D7F36A]" />
+              <span className="h-[2px] w-9 bg-[var(--accent)]" />
 
-              <span className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#D7F36A]">
+              <span className="text-xs font-extrabold uppercase tracking-[0.25em] text-[var(--accent)]">
                 More Than Just A Finish Line
               </span>
             </div>
@@ -167,7 +167,7 @@ export default function RunnerBenefits() {
               <span
                 className="text-transparent"
                 style={{
-                  WebkitTextStroke: "1.5px #D7F36A",
+                  WebkitTextStroke: "1.5px var(--accent)",
                 }}
               >
                 REWARDED.
@@ -177,9 +177,9 @@ export default function RunnerBenefits() {
 
           <div className="benefits-heading-item max-w-md">
             <div className="mb-5 flex items-center gap-3">
-              <span className="h-[3px] w-10 rounded-full bg-[#D7F36A]" />
+              <span className="h-[3px] w-10 rounded-full bg-[var(--accent)]" />
 
-              <span className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-[#D7F36A]">
+              <span className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-[var(--accent)]">
                 Your Race Day Essentials
               </span>
             </div>
@@ -187,7 +187,7 @@ export default function RunnerBenefits() {
             <p className="text-base font-medium leading-8 tracking-wide text-white/65 sm:text-lg">
               From the moment you arrive to the moment you cross the finish
               line, we've got the essentials to make your running experience
-              <span className="font-extrabold text-[#D7F36A]">
+              <span className="font-extrabold text-[var(--accent)]">
                 {" "}worth remembering.
               </span>
             </p>
@@ -202,13 +202,13 @@ export default function RunnerBenefits() {
             return (
               <div
                 key={benefit.number}
-                className="benefit-card group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-all duration-500 hover:-translate-y-2 hover:border-[#D7F36A]/40 hover:bg-white/[0.08] sm:p-7"
+                className="benefit-card group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-all duration-500 hover:-translate-y-2 hover:border-[var(--accent)]/40 hover:bg-white/[0.08] sm:p-7"
               >
-                <div className="pointer-events-none absolute -right-12 -top-12 h-32 w-32 rounded-full bg-[#D7F36A]/0 blur-3xl transition-all duration-500 group-hover:bg-[#D7F36A]/15" />
+                <div className="pointer-events-none absolute -right-12 -top-12 h-32 w-32 rounded-full bg-[var(--accent)]/0 blur-3xl transition-all duration-500 group-hover:bg-[var(--accent)]/15" />
 
                 <div className="relative">
                   <div className="mb-12 flex items-center justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D7F36A]/10 text-[#D7F36A] transition-all duration-300 group-hover:bg-[#D7F36A] group-hover:text-[#102B20]">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--accent)]/10 text-[var(--accent)] transition-all duration-300 group-hover:bg-[var(--accent)] group-hover:text-[var(--primary)]">
                       <Icon size={22} strokeWidth={1.8} />
                     </div>
 
@@ -225,7 +225,7 @@ export default function RunnerBenefits() {
                     {benefit.description}
                   </p>
 
-                  <div className="mt-7 h-[2px] w-8 bg-[#D7F36A]/40 transition-all duration-500 group-hover:w-full group-hover:bg-[#D7F36A]" />
+                  <div className="mt-7 h-[2px] w-8 bg-[var(--accent)]/40 transition-all duration-500 group-hover:w-full group-hover:bg-[var(--accent)]" />
                 </div>
               </div>
             );
@@ -235,7 +235,7 @@ export default function RunnerBenefits() {
         {/* BOTTOM MESSAGE */}
         <div className="benefits-bottom mt-14 flex flex-col justify-between gap-6 border-t border-white/10 pt-8 sm:flex-row sm:items-center lg:mt-20">
           <div>
-            <div className="mb-3 flex items-center gap-2 text-[#D7F36A]">
+            <div className="mb-3 flex items-center gap-2 text-[var(--accent)]">
               <Sparkles size={16} />
 
               <span className="text-[10px] font-extrabold uppercase tracking-[0.22em]">
@@ -245,15 +245,15 @@ export default function RunnerBenefits() {
 
             <h3 className="text-2xl font-black uppercase tracking-tight sm:text-3xl">
               YOU BRING THE ENERGY.
-              <span className="text-[#D7F36A]"> WE BRING THE EXPERIENCE.</span>
+              <span className="text-[var(--accent)]"> WE BRING THE EXPERIENCE.</span>
             </h3>
           </div>
 
           <a
-            href="https://jointheevent.com/events/run-for-nature-like-pari-season-1-5x3263"
+            href="https://jointhevent.com/events/run-for-nature-like-pari-season-1-5x3263"
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex shrink-0 items-center gap-4 rounded-full bg-[#D7F36A] px-7 py-4 text-xs font-extrabold uppercase tracking-wider text-[#102B20] transition-all duration-300 hover:bg-white"
+            className="group inline-flex shrink-0 items-center gap-4 rounded-full bg-[var(--accent)] px-7 py-4 text-xs font-extrabold uppercase tracking-wider text-[var(--primary)] transition-all duration-300 hover:bg-white"
           >
             Join The Run
 

@@ -15,7 +15,7 @@ import {
 gsap.registerPlugin(ScrollTrigger);
 
 const BOOKING_URL =
-  "https://jointheevent.com/events/run-for-nature-like-pari-season-1-5x3263";
+  "https://jointhevent.com/events/run-for-nature-like-pari-season-1-5x3263";
 
 const races = [
   {
@@ -104,11 +104,11 @@ export default function RaceCategories() {
     <section
       ref={sectionRef}
       id="races"
-      className="relative overflow-hidden bg-[#102B20] py-24 text-white sm:py-28 lg:py-20"
+      className="relative overflow-hidden bg-[var(--primary)] py-24 text-white sm:py-28 lg:py-20"
     >
       {/* BACKGROUND DECORATION */}
-      <div className="pointer-events-none absolute -left-40 top-40 h-96 w-96 rounded-full bg-[#D7F36A]/10 blur-[130px]" />
-      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#D7F36A]/10 blur-[130px]" />
+      <div className="pointer-events-none absolute -left-40 top-40 h-96 w-96 rounded-full bg-[var(--accent)]/10 blur-[130px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[var(--accent)]/10 blur-[130px]" />
 
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-16">
 
@@ -117,8 +117,8 @@ export default function RaceCategories() {
 
           <div>
             <div className="race-heading-item mb-6 flex items-center gap-3">
-              <span className="h-[2px] w-9 bg-[#D7F36A]" />
-              <span className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#D7F36A]">
+              <span className="h-[2px] w-9 bg-[var(--accent)]" />
+              <span className="text-xs font-extrabold uppercase tracking-[0.25em] text-[var(--accent)]">
                 Find Your Distance
               </span>
             </div>
@@ -130,7 +130,7 @@ export default function RaceCategories() {
                 <span
                   className="text-transparent"
                   style={{
-                    WebkitTextStroke: "1.5px #D7F36A",
+                    WebkitTextStroke: "1.5px var(--accent)",
                   }}
                 >
                   ONE SPIRIT.
@@ -139,14 +139,14 @@ export default function RaceCategories() {
             </div>
           </div>
                 <div className="race-heading-item max-w-md">
-                    <span className="mb-3 block h-[3px] w-12 rounded-full bg-[#D7F36A]" />
+                    <span className="mb-3 block h-[3px] w-12 rounded-full bg-[var(--accent)]" />
 
                     <p className="text-base font-medium leading-8 tracking-wide text-white/75 sm:text-lg">
                         Whether you're running for the{" "}
-                        <span className="font-bold text-[#D7F36A]">experience</span> or chasing
+                        <span className="font-bold text-[var(--accent)]">experience</span> or chasing
                         your <span className="font-bold text-white">personal best</span>, choose
                         your distance and be part of something{" "}
-                        <span className="font-bold text-[#D7F36A]">bigger.</span>
+                        <span className="font-bold text-[var(--accent)]">bigger.</span>
                     </p>
                 </div>
           
@@ -163,8 +163,8 @@ export default function RaceCategories() {
                 key={race.distance}
                 className={`race-card group relative overflow-hidden rounded-3xl ${
                   isDark
-                    ? "bg-[#D7F36A] text-[#102B20]"
-                    : "border border-white/15 bg-[#18382A] text-white"
+                    ? "bg-[var(--accent)] text-[var(--primary)]"
+                    : "border border-white/15 bg-[var(--primary-light)] text-white"
                 }`}
               >
                 {/* IMAGE */}
@@ -179,8 +179,8 @@ export default function RaceCategories() {
                   <div
                     className={`absolute inset-0 ${
                       isDark
-                        ? "bg-gradient-to-t from-[#102B20]/80 via-[#102B20]/10 to-transparent"
-                        : "bg-gradient-to-t from-[#071B12]/85 via-[#071B12]/10 to-transparent"
+                        ? "bg-gradient-to-t from-[var(--primary)]/80 via-[var(--primary)]/10 to-transparent"
+                        : "bg-gradient-to-t from-[var(--primary-dark)]/85 via-[var(--primary-dark)]/10 to-transparent"
                     }`}
                   />
 
@@ -189,7 +189,7 @@ export default function RaceCategories() {
                     <span className="text-6xl font-black leading-none tracking-tighter text-white sm:text-7xl">
                       {race.distance}
                     </span>
-                    <span className="text-2xl font-black text-[#D7F36A]">
+                    <span className="text-2xl font-black text-[var(--accent)]">
                       {race.suffix}
                     </span>
                   </div>
@@ -201,7 +201,7 @@ export default function RaceCategories() {
 
                   {/* IMAGE BOTTOM TITLE */}
                   <div className="absolute bottom-6 left-6 right-6">
-                    <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[#D7F36A]">
+                    <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--accent)]">
                       Race Category 0{index + 1}
                     </p>
 
@@ -220,7 +220,7 @@ export default function RaceCategories() {
                       <p
                         className={`mb-2 text-[10px] font-extrabold uppercase tracking-[0.2em] ${
                           isDark
-                            ? "text-[#102B20]/60"
+                            ? "text-[var(--primary)]/60"
                             : "text-white/50"
                         }`}
                       >
@@ -234,7 +234,7 @@ export default function RaceCategories() {
                         <span
                           className={`text-xs font-semibold ${
                             isDark
-                              ? "text-[#102B20]/55"
+                              ? "text-[var(--primary)]/55"
                               : "text-white/50"
                           }`}
                         >
@@ -246,7 +246,7 @@ export default function RaceCategories() {
                     <div
                       className={`flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold ${
                         isDark
-                          ? "bg-[#102B20]/10"
+                          ? "bg-[var(--primary)]/10"
                           : "bg-white/10"
                       }`}
                     >
@@ -258,7 +258,7 @@ export default function RaceCategories() {
                   <p
                     className={`mb-7 max-w-md text-sm leading-7 ${
                       isDark
-                        ? "text-[#102B20]/70"
+                        ? "text-[var(--primary)]/70"
                         : "text-white/60"
                     }`}
                   >
@@ -269,7 +269,7 @@ export default function RaceCategories() {
                   <div
                     className={`mb-8 grid grid-cols-1 gap-4 border-t pt-6 sm:grid-cols-2 ${
                       isDark
-                        ? "border-[#102B20]/15"
+                        ? "border-[var(--primary)]/15"
                         : "border-white/15"
                     }`}
                   >
@@ -281,16 +281,16 @@ export default function RaceCategories() {
                         <span
                           className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${
                             isDark
-                              ? "bg-[#102B20]/10"
-                              : "bg-[#D7F36A]/15"
+                              ? "bg-[var(--primary)]/10"
+                              : "bg-[var(--accent)]/15"
                           }`}
                         >
                           <Check
                             size={12}
                             className={
                               isDark
-                                ? "text-[#102B20]"
-                                : "text-[#D7F36A]"
+                                ? "text-[var(--primary)]"
+                                : "text-[var(--accent)]"
                             }
                           />
                         </span>
@@ -298,7 +298,7 @@ export default function RaceCategories() {
                         <span
                           className={`text-xs font-semibold ${
                             isDark
-                              ? "text-[#102B20]/75"
+                              ? "text-[var(--primary)]/75"
                               : "text-white/75"
                           }`}
                         >
@@ -315,8 +315,8 @@ export default function RaceCategories() {
                     rel="noopener noreferrer"
                     className={`group/button flex w-full items-center justify-between rounded-full px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider transition-all duration-300 ${
                       isDark
-                        ? "bg-[#102B20] text-white hover:bg-white hover:text-[#102B20]"
-                        : "bg-[#D7F36A] text-[#102B20] hover:bg-white"
+                        ? "bg-[var(--primary)] text-white hover:bg-white hover:text-[var(--primary)]"
+                        : "bg-[var(--accent)] text-[var(--primary)] hover:bg-white"
                     }`}
                   >
                     Register For {race.distance}{race.suffix}
@@ -324,8 +324,8 @@ export default function RaceCategories() {
                     <span
                       className={`flex h-9 w-9 items-center justify-center rounded-full transition-transform duration-300 group-hover/button:rotate-45 ${
                         isDark
-                          ? "bg-[#D7F36A] text-[#102B20]"
-                          : "bg-[#102B20] text-white"
+                          ? "bg-[var(--accent)] text-[var(--primary)]"
+                          : "bg-[var(--primary)] text-white"
                       }`}
                     >
                       <ArrowUpRight size={18} />
@@ -343,7 +343,7 @@ export default function RaceCategories() {
         <div className="mt-10 flex flex-col gap-3 border-t border-white/15 pt-7 sm:flex-row sm:items-center sm:justify-between">
 
           <div className="flex items-center gap-3">
-            <Trophy size={19} className="text-[#D7F36A]" />
+            <Trophy size={19} className="text-[var(--accent)]" />
             <p className="text-xs font-bold uppercase tracking-wider text-white/70">
               Run Your Race. Make Every Step Count.
             </p>

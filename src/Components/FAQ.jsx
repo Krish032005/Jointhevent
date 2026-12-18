@@ -1,4 +1,3 @@
-
 import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -58,7 +57,7 @@ const faqs = [
 ];
 
 const BOOKING_URL =
-  "https://jointhevent.com/events/run-for-nature-like-pari-season-1-5x3263";
+  "https://jointheevent.com/events/run-for-nature-like-pari-season-1-5x3263";
 
 export default function FAQ() {
   const sectionRef = useRef(null);
@@ -129,11 +128,11 @@ export default function FAQ() {
     <section
       ref={sectionRef}
       id="faq"
-      className="relative overflow-hidden bg-[#F4F5EC] py-24 text-[#102B20] sm:py-28 lg:py-20"
+      className="relative overflow-hidden bg-[var(--background)] py-24 text-[var(--text-primary)] sm:py-28 lg:py-20"
     >
       {/* Background glow */}
-      <div className="pointer-events-none absolute -left-40 top-10 h-[400px] w-[400px] rounded-full bg-[#D7F36A]/25 blur-[130px]" />
-      <div className="pointer-events-none absolute -right-40 bottom-0 h-[350px] w-[350px] rounded-full bg-[#A5C64B]/15 blur-[120px]" />
+      <div className="pointer-events-none absolute -left-40 top-10 h-[400px] w-[400px] rounded-full bg-[var(--accent)]/25 blur-[130px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-[350px] w-[350px] rounded-full bg-[var(--accent-dark)]/15 blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         {/* Heading */}
@@ -154,7 +153,7 @@ export default function FAQ() {
           </div>
 
           <div className="faq-heading max-w-md lg:justify-self-end">
-            <p className="text-base font-medium leading-8 tracking-wide text-[#102B20]/70 sm:text-lg">
+            <p className="text-base font-medium leading-8 tracking-wide text-[var(--text-primary)]/70 sm:text-lg">
               Everything you need to know before you lace up, show up and
               become part of the movement.
             </p>
@@ -169,18 +168,18 @@ export default function FAQ() {
         {/* FAQ content */}
         <div className="grid gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
           {/* Left information panel */}
-          <div className="faq-heading relative flex flex-col justify-between overflow-hidden rounded-3xl bg-[#102B20] p-7 text-white sm:p-9 lg:min-h-[460px]">
-            <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#D7F36A]/15 blur-[75px]" />
+          <div className="faq-heading relative flex flex-col justify-between overflow-hidden rounded-3xl bg-[var(--primary)] p-7 text-white sm:p-9 lg:min-h-[460px]">
+            <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[var(--accent)]/15 blur-[75px]" />
 
             <div className="relative">
-              <span className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-[#D7F36A]">
+              <span className="text-[10px] font-extrabold uppercase tracking-[0.25em] text-[var(--accent)]">
                 Before The Starting Line
               </span>
 
               <h3 className="mt-6 text-3xl font-black uppercase leading-tight sm:text-4xl">
                 STILL HAVE
                 <br />
-                <span className="text-[#D7F36A]">QUESTIONS?</span>
+                <span className="text-[var(--accent)]">QUESTIONS?</span>
               </h3>
 
               <p className="mt-5 max-w-sm text-sm leading-7 text-white/55">
@@ -198,7 +197,7 @@ export default function FAQ() {
                 href={BOOKING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group mt-5 inline-flex items-center gap-3 rounded-full bg-[#D7F36A] px-5 py-3.5 text-xs font-black uppercase tracking-wider text-[#102B20] transition-all duration-300 hover:bg-white"
+                className="group mt-5 inline-flex items-center gap-3 rounded-full bg-[var(--accent)] px-5 py-3.5 text-xs font-black uppercase tracking-wider text-[var(--primary)] transition-all duration-300 hover:bg-white"
               >
                 Register Now
                 <ArrowUpRight
@@ -217,7 +216,7 @@ export default function FAQ() {
               return (
                 <div
                   key={faq.number}
-                  className={`faq-item border-b border-[#102B20]/15 transition-colors duration-300 ${
+                  className={`faq-item border-b border-[var(--text-primary)]/15 transition-colors duration-300 ${
                     isOpen ? "border-[#789A32]/50" : ""
                   }`}
                 >
@@ -230,7 +229,7 @@ export default function FAQ() {
                   >
                     <span
                       className={`w-7 shrink-0 text-[10px] font-black tracking-wider transition-colors duration-300 ${
-                        isOpen ? "text-[#789A32]" : "text-[#102B20]/30"
+                        isOpen ? "text-[#789A32]" : "text-[var(--text-primary)]/30"
                       }`}
                     >
                       {faq.number}
@@ -240,7 +239,7 @@ export default function FAQ() {
                       className={`flex-1 text-sm font-extrabold leading-6 transition-colors duration-300 sm:text-base ${
                         isOpen
                           ? "text-[#789A32]"
-                          : "text-[#102B20] group-hover:text-[#789A32]"
+                          : "text-[var(--text-primary)] group-hover:text-[#789A32]"
                       }`}
                     >
                       {faq.question}
@@ -249,8 +248,8 @@ export default function FAQ() {
                     <span
                       className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${
                         isOpen
-                          ? "rotate-45 border-[#D7F36A] bg-[#D7F36A] text-[#102B20]"
-                          : "border-[#102B20]/15 text-[#102B20]/60 group-hover:border-[#789A32]"
+                          ? "rotate-45 border-[var(--accent)] bg-[var(--accent)] text-[var(--primary)]"
+                          : "border-[var(--text-primary)]/15 text-[var(--text-primary)]/60 group-hover:border-[#789A32]"
                       }`}
                     >
                       <Plus size={17} />
@@ -269,7 +268,7 @@ export default function FAQ() {
                     }}
                     aria-hidden={!isOpen}
                   >
-                    <p className="max-w-2xl pb-7 pl-11 pr-8 text-sm leading-7 text-[#102B20]/60 sm:pl-12 sm:text-base">
+                    <p className="max-w-2xl pb-7 pl-11 pr-8 text-sm leading-7 text-[var(--text-primary)]/60 sm:pl-12 sm:text-base">
                       {faq.answer}
                     </p>
                   </div>
@@ -280,8 +279,8 @@ export default function FAQ() {
         </div>
 
         {/* Bottom note */}
-        <div className="mt-14 flex flex-col gap-3 border-t border-[#102B20]/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs font-medium text-[#102B20]/45">
+        <div className="mt-14 flex flex-col gap-3 border-t border-[var(--text-primary)]/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-xs font-medium text-[var(--text-primary)]/45">
             Have more questions? Check the official event registration page.
           </p>
 
@@ -289,7 +288,7 @@ export default function FAQ() {
             href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex w-fit items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#789A32] transition-colors hover:text-[#102B20]"
+            className="group inline-flex w-fit items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#789A32] transition-colors hover:text-[var(--text-primary)]"
           >
             Official Event Details
             <ArrowUpRight

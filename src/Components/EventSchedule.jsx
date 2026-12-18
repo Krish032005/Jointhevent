@@ -1,4 +1,3 @@
-
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -151,12 +150,12 @@ export default function EventSchedule() {
     <section
       ref={sectionRef}
       id="schedule"
-      className="relative overflow-hidden bg-[#F4F5EC] py-24 text-[#102B20] sm:py-28 lg:py-20"
+      className="relative overflow-hidden bg-[var(--background)] py-24 text-[var(--text-primary)] sm:py-28 lg:py-20"
     >
       {/* Background decoration */}
-      <div className="pointer-events-none absolute -right-40 top-20 h-[420px] w-[420px] rounded-full bg-[#D7F36A]/25 blur-[130px]" />
+      <div className="pointer-events-none absolute -right-40 top-20 h-[420px] w-[420px] rounded-full bg-[var(--accent)]/25 blur-[130px]" />
 
-      <div className="pointer-events-none absolute -left-40 bottom-10 h-[350px] w-[350px] rounded-full bg-[#A5C64B]/15 blur-[120px]" />
+      <div className="pointer-events-none absolute -left-40 bottom-10 h-[350px] w-[350px] rounded-full bg-[var(--accent-dark)]/15 blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         {/* Header */}
@@ -178,7 +177,7 @@ export default function EventSchedule() {
           </div>
 
           <div className="schedule-heading-item max-w-md lg:justify-self-end">
-            <p className="mb-4 text-base font-medium leading-8 tracking-wide text-[#102B20]/70 sm:text-lg">
+            <p className="mb-4 text-base font-medium leading-8 tracking-wide text-[var(--text-primary)]/70 sm:text-lg">
               Every great run begins with a single step. Here's a glimpse of
               how your race-day experience comes together.
             </p>
@@ -191,14 +190,14 @@ export default function EventSchedule() {
         </div>
 
         {/* Event information strip */}
-        <div className="schedule-heading-item mb-14 grid gap-4 rounded-2xl border border-[#102B20]/10 bg-white/65 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
+        <div className="schedule-heading-item mb-14 grid gap-4 rounded-2xl border border-[var(--text-primary)]/10 bg-white/65 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
           <div className="flex items-center gap-4">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#D7F36A]/50">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[var(--accent)]/50">
               <CalendarDays size={20} />
             </div>
 
             <div>
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#102B20]/45">
+              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-primary)]/45">
                 Race Day
               </p>
               <p className="mt-1 text-sm font-extrabold">
@@ -208,12 +207,12 @@ export default function EventSchedule() {
           </div>
 
           <div className="flex items-center gap-4">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#D7F36A]/50">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[var(--accent)]/50">
               <Clock3 size={20} />
             </div>
 
             <div>
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#102B20]/45">
+              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-primary)]/45">
                 Event Window
               </p>
               <p className="mt-1 text-sm font-extrabold">
@@ -223,12 +222,12 @@ export default function EventSchedule() {
           </div>
 
           <div className="flex items-center gap-4 sm:col-span-2 lg:col-span-1">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#D7F36A]/50">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[var(--accent)]/50">
               <MapPin size={20} />
             </div>
 
             <div>
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#102B20]/45">
+              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-primary)]/45">
                 Location
               </p>
               <p className="mt-1 text-sm font-extrabold">
@@ -241,9 +240,9 @@ export default function EventSchedule() {
         {/* Timeline */}
         <div className="schedule-list relative">
           {/* Background timeline line */}
-          <div className="absolute bottom-8 left-[23px] top-8 w-[2px] overflow-hidden bg-[#102B20]/15 sm:left-[31px]">
+          <div className="absolute bottom-8 left-[23px] top-8 w-[2px] overflow-hidden bg-[var(--text-primary)]/15 sm:left-[31px]">
             {/* Animated green progress line */}
-            <div className="schedule-progress-line absolute left-0 top-0 h-full w-full origin-top bg-[#A5C64B]" />
+            <div className="schedule-progress-line absolute left-0 top-0 h-full w-full origin-top bg-[var(--accent-dark)]" />
           </div>
 
           <div className="space-y-5 sm:space-y-6">
@@ -256,16 +255,16 @@ export default function EventSchedule() {
                   className="schedule-card group relative grid grid-cols-[48px_1fr] gap-4 sm:grid-cols-[64px_1fr] sm:gap-7"
                 >
                   {/* Timeline icon */}
-                  <div className="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-[#102B20]/10 bg-[#F4F5EC] transition-all duration-300 group-hover:border-[#A5C64B] group-hover:bg-[#D7F36A] sm:h-16 sm:w-16">
+                  <div className="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-[var(--text-primary)]/10 bg-[var(--background)] transition-all duration-300 group-hover:border-[var(--accent-dark)] group-hover:bg-[var(--accent)] sm:h-16 sm:w-16">
                     <Icon
                       size={21}
                       strokeWidth={1.8}
-                      className="text-[#102B20] sm:h-6 sm:w-6"
+                      className="text-[var(--text-primary)] sm:h-6 sm:w-6"
                     />
                   </div>
 
                   {/* Schedule card */}
-                  <div className="rounded-2xl border border-[#102B20]/10 bg-white/75 p-5 transition-all duration-300 group-hover:-translate-y-1 group-hover:border-[#A5C64B]/50 group-hover:shadow-[0_15px_40px_rgba(16,43,32,0.07)] sm:p-7 lg:p-8">
+                  <div className="rounded-2xl border border-[var(--text-primary)]/10 bg-white/75 p-5 transition-all duration-300 group-hover:-translate-y-1 group-hover:border-[var(--accent-dark)]/50 group-hover:shadow-[0_15px_40px_rgba(16,43,32,0.07)] sm:p-7 lg:p-8">
                     <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-start">
                       <div className="max-w-2xl">
                         <div className="mb-3 flex flex-wrap items-center gap-3">
@@ -273,7 +272,7 @@ export default function EventSchedule() {
                             STEP {item.number}
                           </span>
 
-                          <span className="rounded-full bg-[#D7F36A]/35 px-3 py-1 text-[9px] font-extrabold tracking-[0.15em] text-[#526D22]">
+                          <span className="rounded-full bg-[var(--accent)]/35 px-3 py-1 text-[9px] font-extrabold tracking-[0.15em] text-[#526D22]">
                             {item.tag}
                           </span>
                         </div>
@@ -282,18 +281,18 @@ export default function EventSchedule() {
                           {item.title}
                         </h3>
 
-                        <p className="mt-3 text-sm leading-7 text-[#102B20]/60 sm:text-base">
+                        <p className="mt-3 text-sm leading-7 text-[var(--text-primary)]/60 sm:text-base">
                           {item.description}
                         </p>
                       </div>
 
-                      <div className="flex shrink-0 items-center gap-2 self-start rounded-full border border-[#102B20]/10 px-4 py-2">
+                      <div className="flex shrink-0 items-center gap-2 self-start rounded-full border border-[var(--text-primary)]/10 px-4 py-2">
                         <Clock3
                           size={13}
                           className="text-[#789A32]"
                         />
 
-                        <span className="text-[10px] font-bold uppercase tracking-wider text-[#102B20]/65">
+                        <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--text-primary)]/65">
                           {item.time}
                         </span>
                       </div>
@@ -306,16 +305,16 @@ export default function EventSchedule() {
         </div>
 
         {/* Bottom CTA */}
-        <div className="schedule-bottom mt-16 flex flex-col justify-between gap-7 rounded-3xl bg-[#102B20] p-7 text-white sm:p-10 lg:mt-20 lg:flex-row lg:items-center lg:p-12">
+        <div className="schedule-bottom mt-16 flex flex-col justify-between gap-7 rounded-3xl bg-[var(--primary)] p-7 text-white sm:p-10 lg:mt-20 lg:flex-row lg:items-center lg:p-12">
           <div>
-            <p className="mb-3 text-[10px] font-extrabold uppercase tracking-[0.25em] text-[#D7F36A]">
+            <p className="mb-3 text-[10px] font-extrabold uppercase tracking-[0.25em] text-[var(--accent)]">
               One Morning. Countless Memories.
             </p>
 
             <h3 className="max-w-xl text-3xl font-black uppercase leading-tight tracking-tight sm:text-4xl">
               YOUR MORNING.
               <br />
-              <span className="text-[#D7F36A]">YOUR MOMENT.</span>
+              <span className="text-[var(--accent)]">YOUR MOMENT.</span>
             </h3>
 
             <p className="mt-4 max-w-lg text-sm leading-7 text-white/55">
@@ -328,11 +327,11 @@ export default function EventSchedule() {
             href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex w-fit items-center gap-4 rounded-full bg-[#D7F36A] px-6 py-4 text-xs font-black uppercase tracking-wider text-[#102B20] transition-all duration-300 hover:bg-white"
+            className="group inline-flex w-fit items-center gap-4 rounded-full bg-[var(--accent)] px-6 py-4 text-xs font-black uppercase tracking-wider text-[var(--primary)] transition-all duration-300 hover:bg-white"
           >
             Be Part Of It
 
-            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#102B20] text-[#D7F36A] transition-transform duration-300 group-hover:rotate-45">
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[var(--primary)] text-[var(--accent)] transition-transform duration-300 group-hover:rotate-45">
               <ArrowUpRight size={17} />
             </span>
           </a>

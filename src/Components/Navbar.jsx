@@ -139,7 +139,7 @@ export default function Navbar() {
       ref={navbarRef}
       className={`fixed top-0 left-0 z-50 w-full transition-all duration-500 ${
         scrolled
-          ? "bg-[#102B20]/95 shadow-lg shadow-black/10 backdrop-blur-xl"
+          ? "bg-[var(--primary)]/95 shadow-lg shadow-black/10 backdrop-blur-xl"
           : "bg-transparent"
       }`}
     >
@@ -150,13 +150,13 @@ export default function Navbar() {
           href="#home"
           className="nav-brand group flex items-center gap-3"
         >
-          <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#D7F36A] text-[#102B20] transition-transform duration-300 group-hover:rotate-12">
+          <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[var(--accent)] text-[var(--primary)] transition-transform duration-300 group-hover:rotate-12">
             <Leaf size={23} strokeWidth={2.3} />
           </div>
 
           <div className="leading-none">
             <h2 className="text-xl font-black tracking-tight text-white">
-              RUN <span className="text-[#D7F36A]">FOR</span>
+              RUN <span className="text-[var(--accent)]">FOR</span>
             </h2>
 
             <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.25em] text-white/70">
@@ -171,11 +171,11 @@ export default function Navbar() {
             <a
               key={link.name}
               href={`#${link.to}`}
-              className="nav-link group relative py-2 text-[15px] font-semibold text-white/85 transition-colors duration-300 hover:text-[#D7F36A]"
+              className="nav-link group relative py-2 text-[15px] font-semibold text-white/85 transition-colors duration-300 hover:text-[var(--accent)]"
             >
               {link.name}
 
-              <span className="absolute bottom-0 left-0 h-[2px] w-0 bg-[#D7F36A] transition-all duration-300 group-hover:w-full" />
+              <span className="absolute bottom-0 left-0 h-[2px] w-0 bg-[var(--accent)] transition-all duration-300 group-hover:w-full" />
             </a>
           ))}
         </div>
@@ -193,11 +193,11 @@ export default function Navbar() {
             target="_blank"
             rel="noopener noreferrer"
             tabIndex={scrolled ? 0 : -1}
-            className="nav-cta group flex items-center gap-3 rounded-full bg-[#D7F36A] px-5 py-3 text-sm font-bold text-[#102B20] transition-all duration-300 hover:bg-white hover:shadow-[0_8px_30px_rgba(215,243,106,0.2)]"
+            className="nav-cta group flex items-center gap-3 rounded-full bg-[var(--accent)] px-5 py-3 text-sm font-bold text-[var(--primary)] transition-all duration-300 hover:bg-white hover:shadow-[0_8px_30px_rgba(215,243,106,0.2)]"
           >
             Register Now
 
-            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#102B20] text-white transition-transform duration-300 group-hover:rotate-45">
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[var(--primary)] text-white transition-transform duration-300 group-hover:rotate-45">
               <ArrowUpRight size={16} />
             </span>
           </a>
@@ -217,7 +217,7 @@ export default function Navbar() {
       {/* MOBILE MENU */}
       <div
         ref={mobileMenuRef}
-        className="absolute left-0 top-full hidden w-full flex-col gap-2 border-t border-white/10 bg-[#102B20] px-6 pb-7 pt-5 shadow-xl lg:hidden"
+        className="absolute left-0 top-full hidden w-full flex-col gap-2 border-t border-white/10 bg-[var(--primary)] px-6 pb-7 pt-5 shadow-xl lg:hidden"
         style={{ display: "none" }}
       >
         {navLinks.map((link, index) => (
@@ -226,7 +226,7 @@ export default function Navbar() {
             ref={(el) => (linksRef.current[index] = el)}
             href={`#${link.to}`}
             onClick={closeMenu}
-            className="flex items-center justify-between border-b border-white/10 py-3 text-lg font-semibold text-white/85 transition-colors hover:text-[#D7F36A]"
+            className="flex items-center justify-between border-b border-white/10 py-3 text-lg font-semibold text-white/85 transition-colors hover:text-[var(--accent)]"
           >
             {link.name}
 
@@ -242,7 +242,7 @@ export default function Navbar() {
           target="_blank"
           rel="noopener noreferrer"
           onClick={closeMenu}
-          className="mt-4 flex items-center justify-center gap-2 rounded-full bg-[#D7F36A] py-4 font-bold text-[#102B20]"
+          className="mt-4 flex items-center justify-center gap-2 rounded-full bg-[var(--accent)] py-4 font-bold text-[var(--primary)]"
         >
           Register Now
           <ArrowUpRight size={18} />

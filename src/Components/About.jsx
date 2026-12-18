@@ -12,7 +12,7 @@ import {
 gsap.registerPlugin(ScrollTrigger);
 
 const BOOKING_URL =
-  "https://jointheevent.com/events/run-for-nature-like-pari-season-1-5x3263";
+  "https://jointhevent.com/events/run-for-nature-like-pari-season-1-5x3263";
 
 export default function About() {
   const sectionRef = useRef(null);
@@ -147,10 +147,10 @@ export default function About() {
     <section
       ref={sectionRef}
       id="about"
-      className="relative overflow-hidden bg-[#F4F5EC] pt-24 pb-10 text-[#102B20] sm:pt-28 sm:pb-12 lg:pt-20 lg:pb-12"
+      className="relative overflow-hidden bg-[var(--background)] pt-24 pb-10 text-[var(--text-primary)] sm:pt-28 sm:pb-12 lg:pt-20 lg:pb-12"
     >
       {/* BACKGROUND DECORATION */}
-      <div className="pointer-events-none absolute -right-32 top-20 h-80 w-80 rounded-full bg-[#D7F36A]/20 blur-[110px]" />
+      <div className="pointer-events-none absolute -right-32 top-20 h-80 w-80 rounded-full bg-[var(--accent)]/20 blur-[110px]" />
 
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-16">
         {/* TOP CONTENT */}
@@ -158,9 +158,9 @@ export default function About() {
           {/* LEFT HEADING */}
           <div className="lg:col-span-7">
             <div className="about-label mb-6 flex items-center gap-3">
-              <span className="h-[2px] w-9 bg-[#8AAE35]" />
+              <span className="h-[2px] w-9 bg-[var(--accent-dark)]" />
 
-              <span className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#66852C]">
+              <span className="text-xs font-extrabold uppercase tracking-[0.25em] text-[var(--accent-dark)]">
                 More Than Just A Run
               </span>
             </div>
@@ -183,7 +183,7 @@ export default function About() {
                   <span
                     className="about-title-line block text-transparent"
                     style={{
-                      WebkitTextStroke: "1.5px #102B20",
+                      WebkitTextStroke: "1.5px var(--text-primary)",
                     }}
                   >
                     GREENER
@@ -192,7 +192,7 @@ export default function About() {
 
                 <div className="overflow-hidden">
                   <span className="about-title-line block">
-                    TOMORROW<span className="text-[#A5C64B]">.</span>
+                    TOMORROW<span className="text-[var(--accent-dark)]">.</span>
                   </span>
                 </div>
               </h2>
@@ -206,7 +206,7 @@ export default function About() {
                 A celebration of fitness, nature and togetherness.
               </h3>
 
-              <p className="text-sm leading-7 text-[#102B20]/65 sm:text-base">
+              <p className="text-sm leading-7 text-[var(--text-primary)]/65 sm:text-base">
                 Run For Nature – Like Pari is more than a running event.
                 It is a chance to bring people together, embrace an active
                 lifestyle and take a step towards a greener future.
@@ -218,7 +218,7 @@ export default function About() {
                 href={BOOKING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group mt-7 inline-flex items-center gap-3 border-b border-[#102B20]/30 pb-2 text-sm font-extrabold uppercase tracking-wider transition-colors hover:border-[#789A32] hover:text-[#789A32]"
+                className="group mt-7 inline-flex items-center gap-3 border-b border-[var(--border)] pb-2 text-sm font-extrabold uppercase tracking-wider transition-colors hover:border-[var(--accent-dark)] hover:text-[var(--accent-dark)]"
               >
                 Be Part of the Movement
 
@@ -240,11 +240,11 @@ export default function About() {
               alt="Runners competing together in a marathon"
             />
 
-            <div className="absolute inset-0 bg-gradient-to-t from-[#071B12]/75 via-transparent to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[var(--primary-dark)]/75 via-transparent to-transparent" />
 
             <div className="absolute bottom-6 left-6 right-6 flex flex-col justify-between gap-5 sm:bottom-10 sm:left-10 sm:right-10 sm:flex-row sm:items-end">
               <div className="max-w-lg">
-                <span className="mb-3 inline-block rounded-full bg-[#D7F36A] px-4 py-2 text-[10px] font-extrabold uppercase tracking-[0.2em] text-[#102B20]">
+                <span className="mb-3 inline-block rounded-full bg-[var(--accent)] px-4 py-2 text-[10px] font-extrabold uppercase tracking-[0.2em] text-[var(--primary)]">
                   Run For Nature · 2027
                 </span>
 
@@ -264,7 +264,7 @@ export default function About() {
           </div>
 
           {/* FLOATING CIRCLE BADGE */}
-          <div className="about-badge absolute -right-2 -top-5 flex h-24 w-24 rotate-12 flex-col items-center justify-center rounded-full bg-[#D7F36A] text-center shadow-xl sm:-right-6 sm:-top-8 sm:h-32 sm:w-32">
+          <div className="about-badge absolute -right-2 -top-5 flex h-24 w-24 rotate-12 flex-col items-center justify-center rounded-full bg-[var(--accent)] text-center shadow-xl sm:-right-6 sm:-top-8 sm:h-32 sm:w-32">
             <span className="text-[9px] font-black uppercase tracking-wider sm:text-[10px]">
               Move For
               <br />
@@ -281,14 +281,14 @@ export default function About() {
             return (
               <div
                 key={index}
-                className="about-stat group rounded-2xl border border-[#102B20]/10 bg-white/60 p-6 transition-all duration-300 hover:-translate-y-2 hover:bg-white hover:shadow-xl sm:p-8"
+                className="about-stat group rounded-2xl border border-[var(--border)] bg-white/60 p-6 transition-all duration-300 hover:-translate-y-2 hover:bg-white hover:shadow-xl sm:p-8"
               >
                 <div className="mb-8 flex items-center justify-between">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#D7F36A]/50 transition-colors duration-300 group-hover:bg-[#D7F36A]">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[var(--accent)]/50 transition-colors duration-300 group-hover:bg-[var(--accent)]">
                     <Icon size={22} />
                   </div>
 
-                  <span className="text-xs font-bold text-[#102B20]/30">
+                  <span className="text-xs font-bold text-[var(--text-primary)]/30">
                     0{index + 1}
                   </span>
                 </div>
@@ -301,7 +301,7 @@ export default function About() {
                   {item.title}
                 </p>
 
-                <p className="text-sm leading-relaxed text-[#102B20]/55">
+                <p className="text-sm leading-relaxed text-[var(--text-primary)]/55">
                   {item.description}
                 </p>
               </div>

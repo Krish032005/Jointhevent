@@ -1,4 +1,3 @@
-
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -108,19 +107,19 @@ export default function Gallery() {
     <section
       ref={sectionRef}
       id="gallery"
-      className="relative overflow-hidden bg-[#102B20] py-24 text-white sm:py-28 lg:py-20"
+      className="relative overflow-hidden bg-[var(--primary)] py-24 text-white sm:py-28 lg:py-20"
     >
       {/* Background glow */}
-      <div className="pointer-events-none absolute -right-40 top-20 h-[400px] w-[400px] rounded-full bg-[#D7F36A]/10 blur-[130px]" />
-      <div className="pointer-events-none absolute -left-40 bottom-0 h-[350px] w-[350px] rounded-full bg-[#A5C64B]/10 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 top-20 h-[400px] w-[400px] rounded-full bg-[var(--accent)]/10 blur-[130px]" />
+      <div className="pointer-events-none absolute -left-40 bottom-0 h-[350px] w-[350px] rounded-full bg-[var(--accent-dark)]/10 blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         {/* Header */}
         <div className="mb-14 flex flex-col justify-between gap-8 lg:mb-16 lg:flex-row lg:items-end">
           <div>
             <div className="gallery-heading mb-5 flex items-center gap-3">
-              <span className="h-[3px] w-10 rounded-full bg-[#D7F36A]" />
-              <span className="text-[10px] font-extrabold uppercase tracking-[0.3em] text-[#D7F36A]">
+              <span className="h-[3px] w-10 rounded-full bg-[var(--accent)]" />
+              <span className="text-[10px] font-extrabold uppercase tracking-[0.3em] text-[var(--accent)]">
                 Moments That Move Us
               </span>
             </div>
@@ -128,7 +127,7 @@ export default function Gallery() {
             <h2 className="gallery-heading text-5xl font-black uppercase leading-[0.95] tracking-[-0.055em] sm:text-6xl md:text-7xl lg:text-[5.5rem]">
               MORE THAN
               <br />
-              <span className="text-[#D7F36A]">A RACE.</span>
+              <span className="text-[var(--accent)]">A RACE.</span>
             </h2>
           </div>
 
@@ -138,7 +137,7 @@ export default function Gallery() {
               Here's to the moments that bring us together.
             </p>
 
-            <div className="mt-5 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[#D7F36A]">
+            <div className="mt-5 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[var(--accent)]">
               <Camera size={16} />
               The spirit of running
             </div>
@@ -160,15 +159,15 @@ export default function Gallery() {
               />
 
               {/* Image overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#071B12]/85 via-[#071B12]/10 to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-100" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[var(--primary-dark)]/85 via-[var(--primary-dark)]/10 to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-100" />
 
               {/* Hover accent */}
-              <div className="absolute inset-0 border border-white/0 transition-all duration-500 group-hover:border-[#D7F36A]/50 group-hover:inset-3" />
+              <div className="absolute inset-0 border border-white/0 transition-all duration-500 group-hover:border-[var(--accent)]/50 group-hover:inset-3" />
 
               {/* Image label */}
               <div className="absolute bottom-0 left-0 flex w-full items-end justify-between p-5 sm:p-6">
                 <div>
-                  <span className="mb-2 block text-[9px] font-bold tracking-[0.25em] text-[#D7F36A]">
+                  <span className="mb-2 block text-[9px] font-bold tracking-[0.25em] text-[var(--accent)]">
                     0{image.id} / 05
                   </span>
                   <h3 className="text-sm font-black uppercase tracking-[0.12em] text-white sm:text-base">
@@ -176,7 +175,7 @@ export default function Gallery() {
                   </h3>
                 </div>
 
-                <div className="flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-white/10 text-white backdrop-blur-sm transition-all duration-300 group-hover:rotate-45 group-hover:border-[#D7F36A] group-hover:bg-[#D7F36A] group-hover:text-[#102B20]">
+                <div className="flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-white/10 text-white backdrop-blur-sm transition-all duration-300 group-hover:rotate-45 group-hover:border-[var(--accent)] group-hover:bg-[var(--accent)] group-hover:text-[var(--primary)]">
                   <ArrowUpRight size={17} />
                 </div>
               </div>
@@ -187,7 +186,7 @@ export default function Gallery() {
         {/* Bottom banner */}
         <div className="gallery-footer mt-12 flex flex-col justify-between gap-5 border-t border-white/15 pt-8 sm:flex-row sm:items-center">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#D7F36A]/15 text-[#D7F36A]">
+            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--accent)]/15 text-[var(--accent)]">
               <Images size={19} />
             </div>
 
@@ -200,7 +199,7 @@ export default function Gallery() {
             href="https://jointheevent.com/events/run-for-nature-like-pari-season-1-5x3263"
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex w-fit items-center gap-3 text-xs font-extrabold uppercase tracking-[0.15em] text-[#D7F36A] transition-colors hover:text-white"
+            className="group inline-flex w-fit items-center gap-3 text-xs font-extrabold uppercase tracking-[0.15em] text-[var(--accent)] transition-colors hover:text-white"
           >
             Create Your Moment
             <ArrowUpRight
